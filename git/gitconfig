@@ -65,9 +65,6 @@
 	colormovedws = allow-indentation-change
 [interactive]
 	diffFilter = diff-highlight
-[diff "lockb"]
-	binary = true
-	textconv = bun
 [diff "gem"]
 	textconv = gem spec
 [diff "sqlite3"]
@@ -75,7 +72,14 @@
 	textconv = "echo .dump | sqlite3"
 [credential]
 	helper = cache --timeout=3600
+[credential "https://ampcode.com/"]
+	helper = !amp git-credential-helper
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
 [include]
 	path = .gitconfig.local
 
-# vim: set ft=gitconfig
+# vim: ft=gitconfig
