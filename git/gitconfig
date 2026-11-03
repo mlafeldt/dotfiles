@@ -2,11 +2,8 @@
 	name = Mathias Lafeldt
 	email = mathias.lafeldt@gmail.com
 	signingkey = ECB164AC027DA2ED
-[color]
-	ui = true
 [alias]
 	aa = add --all :/
-	actions = ci-status --verbose --color=always
 	bc = !sh -c 'git branch --merged | grep -v \\* | grep -v + | xargs -n 1 git branch -d'
 	bl = branch -v --sort=-committerdate
 	br = branch
@@ -18,7 +15,6 @@
 	din = diff --name-only
 	fe = fetch --all --prune
 	fixup = commit --amend -C HEAD
-	gn = goodness
 	lol = log --graph --decorate --oneline
 	pi = cherry-pick
 	rh = reset --hard
@@ -29,7 +25,6 @@
 	wip = commit -amWIP --no-gpg-sign
 	wt = worktree
 [core]
-	whitespace = trailing-space,space-before-tab
 	autocrlf = input
 	excludesfile = ~/.gitignore_global
 	attributesfile = ~/.gitattributes_global
@@ -39,10 +34,7 @@
 [commit]
 	gpgsign = true
 	template = ~/.gitmessage
-[log]
-	decorate = true
 [push]
-	default = simple
 	autoSetupRemote = true
 [pull]
 	rebase = true
@@ -59,14 +51,11 @@
 [diff]
 	renames = copies
 	algorithm = patience
-	compactionHeuristic = true
 	noprefix = true
 	colormoved = default
 	colormovedws = allow-indentation-change
 [interactive]
 	diffFilter = diff-highlight
-[diff "gem"]
-	textconv = gem spec
 [diff "sqlite3"]
 	binary = true
 	textconv = "echo .dump | sqlite3"
