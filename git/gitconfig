@@ -70,15 +70,20 @@
 [diff "sqlite3"]
 	binary = true
 	textconv = "echo .dump | sqlite3"
-[credential]
-	helper = cache --timeout=3600
-[credential "https://ampcode.com/"]
-	helper = !amp git-credential-helper
 [filter "lfs"]
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
 	clean = git-lfs clean -- %f
+[credential "https://ampcode.com/"]
+	helper = 
+	helper = !amp git-credential-helper
+[credential "https://github.com"]
+	helper = 
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !gh auth git-credential
 [include]
 	path = .gitconfig.local
 
