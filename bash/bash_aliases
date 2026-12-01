@@ -4,6 +4,7 @@ alias ag=rg
 alias rga='rg --no-ignore'
 alias cat=bat
 alias hd='hexdump -C'
+alias hub='GITHUB_TOKEN=$(gh auth token) hub'
 
 alias zb='zig build --summary new'
 alias zt='zig build test --summary new'
