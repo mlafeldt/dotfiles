@@ -67,6 +67,9 @@ if [ -f "$HOME/.rustup/toolchains/stable-aarch64-apple-darwin/etc/bash_completio
     . "$HOME/.rustup/toolchains/stable-aarch64-apple-darwin/etc/bash_completion.d/cargo"
 fi
 
+# Laravel
+[ -f "$HOME/.config/laravel-cli/env.sh" ] && . "$HOME/.config/laravel-cli/env.sh"
+
 #
 # macOS cross compiler toolchains
 # https://github.com/messense/homebrew-macos-cross-toolchains
